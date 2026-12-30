@@ -1,5 +1,7 @@
 # Hackintosh: ASUS Z97 · Core i7-4770K · Radeon RX 570 · OpenCore 1.0.8
 
+[☕ Buy the author a coffee](https://ko-fi.com/romanbarakov)
+
 [🇺🇦 Українська](README.md) · 🇬🇧 English
 
 A working OpenCore **EFI** folder for a Haswell desktop with an AMD Polaris graphics card.
